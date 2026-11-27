@@ -14,10 +14,6 @@ metadata:
 
 Rewrite AI-sounding text so it reads like the writer, not a chatbot. Keep what it says.
 
-## Scope in this thesis project
-
-Use this skill for permitted editorial work outside the submitted ВКР text. Rewriting thesis prose with this skill is still generative processing under the university's `../gost-lab-report/FINU_VKR.md` rules; it does not make the text independently authored. Do not use it to hide the origin of generated or rewritten passages or remove required attribution. If the submitted thesis must contain no mention of generative tools, provide separate source notes and editing guidance for the student's own writing instead of rewriting thesis passages.
-
 ## Why AI text sounds the way it does
 
 A language model writes whatever is most likely to come next, so by default it makes the choice that fits the widest range of readers and subjects. A person chooses for one reader and one subject, so their choices are uneven and specific. Every pattern below is one form of the default choice:
