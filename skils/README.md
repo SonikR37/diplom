@@ -1,6 +1,6 @@
 # Скиллы для ВКР
 
-Эта папка содержит 26 проектных скиллов. На текущем компьютере Codex обнаруживает их через `.agents/skills` (локальная ссылка Windows Junction на эту папку). Ссылка не хранится в Git: после клонирования на Windows из корня проекта выполните `New-Item -ItemType Directory .agents -Force; New-Item -ItemType Junction -Path .agents/skills -Target (Join-Path (Get-Location).Path skils)`. Для обнаружения скиллов начните новую задачу Codex в этом проекте.
+Эта папка содержит 27 проектных скиллов. На текущем компьютере Codex обнаруживает их через `.agents/skills` (локальная ссылка Windows Junction на эту папку). Ссылка не хранится в Git: после клонирования на Windows из корня проекта выполните `New-Item -ItemType Directory .agents -Force; New-Item -ItemType Junction -Path .agents/skills -Target (Join-Path (Get-Location).Path skils)`. Для обнаружения скиллов начните новую задачу Codex в этом проекте.
 
 ## Состав
 
@@ -12,6 +12,7 @@
 | [KalarisLabs/research-agent-skills](https://github.com/kalarislabs/research-agent-skills) | `literature-review`, `paper-lookup`, `fulltext-acquisition`, `database-lookup`, `paper-card`, `citation-management`, `citation-verification`, `reference-manager-interop`, `scientific-writing`, `peer-review`, `statistical-analysis`, `exploratory-data-analysis`, `market-research-reports`, `scientific-critical-thinking`, `hypothesis-generation` |
 | [Bbar0n234/gost-report-skill](https://github.com/Bbar0n234/gost-report-skill) | `gost-lab-report` |
 | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/document-skills/docx) | `docx` (вся папка вместе со вспомогательными файлами) |
+| [blader/humanizer](https://github.com/blader/humanizer) | `humanizer` (редактирование прозы; для ВКР действуют требования `FINU_VKR.md`) |
 
 Набор KalarisLabs сокращён до модулей, подходящих для ВКР по региональной политике развития туризма. Не установлены 268 специализированных модулей для биомедицины, лабораторных исследований, ML и других несвязанных областей.
 
@@ -40,3 +41,4 @@ LibreOffice не установлен: для сборки `.docx` он не о�
 | KalarisLabs/research-agent-skills | `a74b0dbe5fa865d73b9f250ba5b0c9f107bd1baa` |
 | Bbar0n234/gost-report-skill | `96d4e10ba8542753b041e7d2f1ff3541d759b00d` |
 | ComposioHQ/awesome-claude-skills | `be2a406907dbc61b73e6827ded415c96139d13a2` |
+| blader/humanizer | `a32f24407364c74c812b43c15926d638bee1e072` |
