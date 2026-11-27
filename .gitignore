@@ -1,0 +1,16 @@
+# Локальные инструкции и окружение Codex
+/skils/_python/
+/skils/_tools/
+/.agent/
+/.agents/
+/AGENTS.md
+
+# Временные файлы редакторов и скриптов
+~$*
+*.tmp
+*.bak
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
